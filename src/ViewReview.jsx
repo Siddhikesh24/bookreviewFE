@@ -17,17 +17,19 @@ function ViewReview(){
 
         axios.get(url)
         .then(res=>{
-            setInfo(Array.isArray(res.data) ? res.data : []);
+            setInfo(res.data);
+            //setInfo(Array.isArray(res.data) ? res.data : []);
         }).catch(err=>{
-            setError("Unable to load reviews: " + (err.message || "Server issue"));
+            console.log("issue"+err);
+            //setError("Unable to load reviews: " + (err.message || "Server issue"));
         }).finally(()=>{
             setLoading(false);
         })
     },[])
     return(
         <>
-            {loading && <p>Loading reviews...</p>}
-            {error && <p role="alert">{error}</p>}
+            {/* {loading && <p>Loading reviews...</p>}
+            {error && <p role="alert">{error}</p>} */}
             <table className="reviews-table">
                 <thead>
                     <tr>
