@@ -28,8 +28,8 @@ function ViewReview(){
     },[])
     return(
         <>
-            {/* {loading && <p>Loading reviews...</p>}
-            {error && <p role="alert">{error}</p>} */}
+            {loading && <p>Loading reviews...</p>}
+            {error && <p role="alert">{error}</p>}
             <table className="reviews-table">
                 <thead>
                     <tr>
